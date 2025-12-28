@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bros Junk Removal | Fast & Affordable Junk Removal</title>
+  <meta name="description" content="Bros Junk Removal offers fast, affordable, and eco-friendly junk removal for homes and businesses. Call 404-822-5353 for a free estimate." />
+  <meta name="keywords" content="junk removal, hauling services, trash removal, cleanout services, Atlanta junk removal" />
+
+  <!-- SEO & Social -->
+  <meta property="og:title" content="Bros Junk Removal" />
+  <meta property="og:description" content="Fast, affordable junk removal you can trust." />
+  <meta property="og:type" content="website" />
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: #1f2933;
+      color: #ffffff;
+      line-height: 1.6;
+    }
+    header {
+      background: #111827;
+      padding: 1.5rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    header img {
+      height: 70px;
+    }
+    nav a {
+      color: #ffffff;
+      margin-left: 1.5rem;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    nav a:hover {
+      color: #38bdf8;
+    }
+    .hero {
+      background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1597764699522-2cdb31d47e12');
+      background-size: cover;
+      background-position: center;
+      padding: 6rem 2rem;
+      text-align: center;
+    }
+    .hero h1 {
+      font-size: 3rem;
+      margin-bottom: 1rem;
+    }
+    .hero p {
+      font-size: 1.2rem;
+      margin-bottom: 2rem;
+    }
+    .btn {
+      background: #22c55e;
+      color: #000;
+      padding: 0.8rem 1.5rem;
+      border-radius: 5px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    .btn:hover {
+      background: #16a34a;
+    }
+    section {
+      padding: 4rem 2rem;
+      max-width: 1100px;
+      margin: auto;
+    }
+    .services {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 2rem;
+    }
+    .card {
+      background: #111827;
+      padding: 2rem;
+      border-radius: 10px;
+      text-align: center;
+    }
+    .card h3 {
+      margin-bottom: 1rem;
+      color: #38bdf8;
+    }
+    footer {
+      background: #020617;
+      text-align: center;
+      padding: 2rem;
+      font-size: 0.9rem;
+    }
+    footer a {
+      color: #38bdf8;
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <img src="IMG_8572.jpeg" alt="Bros Junk Removal Logo" />
+  <nav>
+    <a href="#services">Services</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h1>Bros Junk Removal</h1>
+  <p>Fast. Affordable. Reliable Junk Removal Services</p>
+  <a class="btn" href="tel:4048225353">Call Now: 404-822-5353</a>
+</section>
+
+<section id="services">
+  <h2>Our Services</h2>
+  <div class="services">
+    <div class="card">
+      <h3>Residential Junk Removal</h3>
+      <p>Garages, basements, attics, apartments, and full home cleanouts.</p>
+    </div>
+    <div class="card">
+      <h3>Commercial Cleanouts</h3>
+      <p>Offices, warehouses, retail spaces, and construction debris.</p>
+    </div>
+    <div class="card">
+      <h3>Furniture & Appliance Removal</h3>
+      <p>Couches, mattresses, refrigerators, washers, dryers, and more.</p>
+    </div>
+    <div class="card">
+      <h3>Eco-Friendly Disposal</h3>
+      <p>We recycle and donate whenever possible to reduce landfill waste.</p>
+    </div>
+  </div>
+</section>
+
+<section id="pricing">
+  <h2>Transparent Pricing</h2>
+  <p>Our pricing is fair, competitive, and based on volume and labor. No hidden fees.</p>
+  <div class="services">
+    <div class="card"><strong>Single Item</strong><br>$75 – $125<br>(Mattress, Couch, Appliance)</div>
+    <div class="card"><strong>1/4 Truck Load</strong><br>$150 – $200<br>Small cleanouts</div>
+    <div class="card"><strong>1/2 Truck Load</strong><br>$250 – $300<br>Garage or room cleanout</div>
+    <div class="card"><strong>3/4 Truck Load</strong><br>$350 – $425<br>Large cleanouts</div>
+    <div class="card"><strong>Full Truck Load</strong><br>$450 – $550<br>Estate & full property cleanouts</div>
+  </div>
+  <p><em>*Final pricing depends on weight, access, and labor. Call for an exact quote.</em></p>
+</section>
+
+<section id="about">
+  <h2>Why Choose Bros Junk Removal?</h2>
+  <p>
+    Bros Junk Removal is a locally owned and operated junk hauling company dedicated to honest pricing,
+    dependable service, and customer satisfaction. Whether you need a single item removed or a full
+    property cleanout, our team shows up on time and gets the job done right.
+  </p>
+</section>
+
+<section id="contact">
+  <h2>Get a Free Estimate</h2>
+  <p><strong>Phone:</strong> <a href="tel:4048225353">404-822-5353</a></p>
+  <p><strong>Email:</strong> <a href="mailto:sales@brosjunkremoval.com">sales@brosjunkremoval.com</a></p>
+
+  <h3>Request a Quote</h3>
+  <form method="post" action="#" style="max-width:500px;margin-top:1rem;">
+    <input type="text" placeholder="Full Name" required style="width:100%;padding:0.7rem;margin-bottom:0.5rem;" />
+    <input type="tel" placeholder="Phone Number" required style="width:100%;padding:0.7rem;margin-bottom:0.5rem;" />
+    <input type="email" placeholder="Email Address" style="width:100%;padding:0.7rem;margin-bottom:0.5rem;" />
+    <textarea placeholder="What do you need removed?" required style="width:100%;padding:0.7rem;margin-bottom:0.5rem;"></textarea>
+    <button class="btn" type="submit">Get Free Quote</button>
+  </form>
+</section>
+
+<section id="reviews">
+  <h2>Customer Reviews</h2>
+  <div class="services">
+    <div class="card"><p>⭐⭐⭐⭐⭐<br>Fast service and fair pricing. Highly recommend Bros Junk Removal!</p></div>
+    <div class="card"><p>⭐⭐⭐⭐⭐<br>Same-day pickup and very professional crew.</p></div>
+    <div class="card"><p>⭐⭐⭐⭐⭐<br>They cleared my garage in under an hour. Amazing work.</p></div>
+  </div>
+</section>
+
+<section id="areas">
+  <h2>Service Areas</h2>
+  <p>We proudly provide junk removal services in:</p>
+  <ul>
+    <li>Atlanta, GA</li>
+    <li>Marietta, GA</li>
+    <li>Sandy Springs, GA</li>
+    <li>Decatur, GA</li>
+    <li>Surrounding Metro Areas</li>
+  </ul>
+</section>
+
+<section id="map">
+  <h2>Find Us</h2>
+  <iframe src="https://www.google.com/maps?q=Atlanta,GA&output=embed" width="100%" height="300" style="border:0;" loading="lazy"></iframe>
+</section>
+
+<footer>
+  <p>&copy; 2025 Bros Junk Removal. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
